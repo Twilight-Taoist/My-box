@@ -2,6 +2,7 @@
   <Project Path="../CSharp4数组的使用/CSharp4数组的使用.csproj" Id="3b4b2af1-5b5d-47c7-9f0e-12c8945e3482" />
   <Project Path="../CSharp5继承的尝试/CSharp5继承的尝试.csproj" Id="a93cdba8-a932-49a6-9086-398f12598fca" />
   <Project Path="../CSharp6值类型与引用类型与特殊的string/CSharp6值类型与引用类型与特殊的string.csproj" Id="37f738fb-f3d7-4e65-a13f-0481d1dba282" />
+  <Project Path="../CSharp7 函数/CSharp7 函数.csproj" Id="6dae60ac-7d84-49bb-98ab-0236995f167f" />
   <Project Path="..\CSharp枚举练习\CSharp3枚举练习.csproj" Id="97a792f5-47c5-4b30-ac71-dddfdd24a2bc" />
   <Project Path="..\CSharp随机数相关练习\CSharp2随机数相关练习.csproj" Id="c43df103-fb26-4dbe-8335-05026c4d6e82" />
   <Project Path="CSharp1入门控制台练习.csproj" Id="e2eb7d35-9bf6-46ed-9006-f3cb1e5adcb0" />
